@@ -47,10 +47,7 @@ src/
 
 ---
 
-## 🔐 Admin Dashboard Login Credentials
 
-- **Admin ID**: `admin`
-- **Password**: `admin123`
 
 ---
 
